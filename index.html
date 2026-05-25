@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manali Adventure Trip 2026</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#f4f7fb;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=2070&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:900px;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      font-weight:700;
+    }
+
+    .hero p{
+      font-size:1.2rem;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 28px;
+      background:#ff7b00;
+      color:white;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ff5500;
+      transform:translateY(-2px);
+    }
+
+    section{
+      padding:70px 8%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:2.5rem;
+      color:#0d1b2a;
+    }
+
+    .timeline{
+      position:relative;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    .timeline::after{
+      content:'';
+      position:absolute;
+      width:4px;
+      background:#ff7b00;
+      top:0;
+      bottom:0;
+      left:50%;
+      margin-left:-2px;
+    }
+
+    .container{
+      padding:20px 40px;
+      position:relative;
+      width:50%;
+    }
+
+    .container.left{
+      left:0;
+    }
+
+    .container.right{
+      left:50%;
+    }
+
+    .content{
+      padding:25px;
+      background:white;
+      border-radius:18px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .content h3{
+      color:#ff6600;
+      margin-bottom:10px;
+    }
+
+    .content ul{
+      margin-left:18px;
+      margin-top:10px;
+    }
+
+    .content li{
+      margin-bottom:8px;
+    }
+
+    .budget-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .budget-card{
+      background:white;
+      padding:25px;
+      border-radius:18px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .budget-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .budget-card h3{
+      color:#ff6600;
+      margin-bottom:10px;
+    }
+
+    .highlight{
+      font-size:1.5rem;
+      font-weight:700;
+      color:#0d1b2a;
+    }
+
+    .tips{
+      background:#0d1b2a;
+      color:white;
+      border-radius:20px;
+      padding:40px;
+    }
+
+    .tips ul{
+      margin-left:20px;
+      margin-top:20px;
+    }
+
+    footer{
+      background:#0d1b2a;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.5rem;
+      }
+
+      .timeline::after{
+        left:20px;
+      }
+
+      .container{
+        width:100%;
+        padding-left:60px;
+        padding-right:20px;
+      }
+
+      .container.right{
+        left:0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <h1>🏔️ Manali Adventure Trip 2026</h1>
+    <p>10-Day Scenic Himalayan Journey from Hyderabad to Manali & Kasol</p>
+    <a href="#itinerary" class="btn">Explore Itinerary</a>
+  </div>
+</header>
+
+<section id="overview">
+  <div class="section-title">
+    <h2>✨ Trip Overview</h2>
+  </div>
+
+  <div class="budget-grid">
+
+    <div class="budget-card">
+      <h3>📍 Destinations</h3>
+      <p>Delhi, Manali, Solang Valley, Sissu, Kasol, Manikaran</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>🚆 Travel Style</h3>
+      <p>Train + Volvo Bus + Scooter Adventure</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>💸 Total Budget</h3>
+      <p class="highlight">₹46,000</p>
+      <p>For 2 People</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>🗓️ Dates</h3>
+      <p>29 May 2026 → 07 June 2026</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="itinerary">
+  <div class="section-title">
+    <h2>🧭 Day Wise Itinerary</h2>
+  </div>
+
+  <div class="timeline">
+
+    <div class="container left">
+      <div class="content">
+        <h3>Day 1 – Hyderabad → Delhi</h3>
+        <p>🚆 Train starts at 4:20 PM</p>
+        <ul>
+          <li>Pack snacks & essentials</li>
+          <li>Relaxing overnight train journey</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h3>Day 2 – Delhi → Manali</h3>
+        <ul>
+          <li>Metro to Kashmiri Gate ISBT</li>
+          <li>Overnight Volvo Bus to Manali</li>
+          <li>Enjoy first mountain weather</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h3>Day 3 – Old Manali Chill Day</h3>
+        <ul>
+          <li>Hotel check-in & rest</li>
+          <li>Walk through Old Manali lanes</li>
+          <li>Dinner at Tenzin Dhaba</li>
+          <li>Coffee at Dylan’s Café</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h3>Day 4 – Temples & Waterfalls</h3>
+        <ul>
+          <li>Hadimba Temple forest walk</li>
+          <li>Vashisht Hot Springs</li>
+          <li>Jogini Falls hike</li>
+          <li>Dinner at Cafe 1947</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h3>Day 5 – Solang Valley Adventure</h3>
+        <ul>
+          <li>🪂 Paragliding</li>
+          <li>🏎️ ATV Ride</li>
+          <li>🎢 Zipline</li>
+          <li>Chairlift viewpoint</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h3>Day 6 – Atal Tunnel & Sissu</h3>
+        <ul>
+          <li>Early scenic ride</li>
+          <li>Atal Tunnel drive</li>
+          <li>Sissu Valley & waterfall</li>
+          <li>Rohtang viewpoints</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h3>Day 7 – River Rafting Day</h3>
+        <ul>
+          <li>🚣 Beas River rafting</li>
+          <li>Café hopping in Old Manali</li>
+          <li>Relaxed evening dinner</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h3>Day 8 – Kasol & Manikaran</h3>
+        <ul>
+          <li>Govt bus to Kasol</li>
+          <li>Bike rental</li>
+          <li>Visit Manikaran Sahib</li>
+          <li>Stay at Drifter's Inn</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h3>Day 9 – Return to Delhi</h3>
+        <ul>
+          <li>Bus from Kasol → Delhi</li>
+          <li>Buffer for traffic delays</li>
+          <li>Train back to Hyderabad</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h3>Day 10 – Hyderabad Arrival</h3>
+        <ul>
+          <li>Relax on train</li>
+          <li>Trip ends 🎉</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>💰 Budget Breakdown</h2>
+  </div>
+
+  <div class="budget-grid">
+
+    <div class="budget-card">
+      <h3>🚆 Train Tickets</h3>
+      <p>₹9,600</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>🚌 Bus Tickets</h3>
+      <p>₹7,200</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>🏨 Hotels</h3>
+      <p>₹7,500</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>🛵 Scooter + Fuel</h3>
+      <p>₹6,500</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>🍜 Food</h3>
+      <p>₹11,000</p>
+    </div>
+
+    <div class="budget-card">
+      <h3>🎯 Miscellaneous</h3>
+      <p>₹5,000</p>
+    </div>
+
+  </div>
+
+  <div style="margin-top:40px;text-align:center;">
+    <h2>Total Estimated Budget</h2>
+    <p class="highlight">₹46,000 for 2 People</p>
+  </div>
+</section>
+
+<section>
+  <div class="tips">
+    <h2>⚠️ Important Trip Tips</h2>
+
+    <ul>
+      <li>Carry rain jackets & quick-dry clothes (June weather changes fast)</li>
+      <li>Always start mountain rides early morning</li>
+      <li>Avoid riding scooters after sunset</li>
+      <li>Keep offline Google Maps downloaded</li>
+      <li>Carry cash for remote cafés and fuel stations</li>
+      <li>Keep buffer time for landslides/traffic near Rohtang</li>
+      <li>Wear proper shoes during rafting and waterfall hikes</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <h2>🏔️ Manali Adventure 2026</h2>
+  <p>Made with ❤️ for an unforgettable Himalayan journey</p>
+</footer>
+
+</body>
+</html>
